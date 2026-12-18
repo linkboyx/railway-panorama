@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "real",
-  "generatedAt": "2026-12-18T03:43:21.381Z",
+  "generatedAt": "2026-12-18T04:27:47.905Z",
   "timezone": "Asia/Shanghai",
   "dates": [
     "2026-12-18",
@@ -72,10 +72,10 @@
     }
   ],
   "counts": {
-    "trains": 20348,
-    "drawable": 20348,
+    "trains": 20648,
+    "drawable": 20648,
     "stations": 3310,
     "edges": 72196,
-    "segments": 17876
+    "segments": 17948
   }
 }
