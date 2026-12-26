@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "real",
-  "generatedAt": "2026-12-26T04:24:59.190Z",
+  "generatedAt": "2026-12-26T05:36:27.288Z",
   "timezone": "Asia/Shanghai",
   "dates": [
     "2026-12-26",
@@ -17,7 +17,8 @@
     "2027-01-05",
     "2027-01-06",
     "2027-01-07",
-    "2027-01-08"
+    "2027-01-08",
+    "2027-01-09"
   ],
   "osmBase": "2026-09-24T15:40:41Z",
   "bbox": [
@@ -71,10 +72,10 @@
     }
   ],
   "counts": {
-    "trains": 23927,
-    "drawable": 23927,
+    "trains": 24028,
+    "drawable": 24028,
     "stations": 3331,
     "edges": 72196,
-    "segments": 18788
+    "segments": 18795
   }
 }
